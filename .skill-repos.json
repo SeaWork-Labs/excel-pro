@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "顶级 Excel 数据分析与自动化专家，覆盖数据诊断、清洗整理、统计分析、可视化报表，以及 Python（pandas/openpyxl）、VBA、Bash 脚本的编写与自动化执行。 触发条件：用户提到 Excel 数据分析、报表生成、数据清洗/整理、数据可视化/图表、用 Python 处理 Excel、VBA 自动化、批量数据处理、数据诊断，或直接上传 Excel 文件请求分析。 不适用于：纯公式咨询（如 VLOOKUP 怎么写，请改用 excel-expert）、非 Excel 生态工具（Tableau、Power BI、纯 SQL），以及 Excel 安装激活等技术问题。"
+}
